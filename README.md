@@ -1,5 +1,4 @@
-# fruit-instance-segmentation
-
+# Fruit Instance Segmentation
 Find and label every apple and orange in one photo, with classical computer
 vision only: OpenCV + numpy, CPU, no training, no pretrained weights.
 
